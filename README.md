@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fabhijeetraghuvanshi00&query=%24.public_repos&style=for-the-badge&logo=git&label=REPOS&color=040b1c&labelColor=0066ff&logoColor=ffffff" alt="Public Repos" />
 </a>
 <a href="https://github.com/abhijeetraghuvanshi00?tab=followers">
-  <img src="https://img.shields.io/github/followers/abhijeetraghuvanshi00?style=for-the-badge&logo=github&label=FOLLOWERS&color=040b1c&labelColor=0066ff&logoColor=ffffff" alt="Followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fabhijeetraghuvanshi00&query=%24.followers&style=for-the-badge&logo=github&label=FOLLOWERS&color=040b1c&labelColor=0066ff&logoColor=ffffff" alt="Followers" />
 </a>
 
 </div>
@@ -79,7 +79,7 @@ Currently leading <code>Sofxemo Infotech</code>, I architect custom web platform
 <br/><br/>
 
 <a href="https://github.com/abhijeetraghuvanshi00">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhijeetraghuvanshi00&bg_color=040b1c&color=38bdf8&line=0077ff&point=ffffff&area=true&area_color=0066ff&hide_border=false&border_color=0066ff&title_color=ffffff&custom_title=My%20Contributions" width="100%" alt="Abhijeet Contribution Graph" />
+  <img src="./assets/contrib-graph.svg" width="100%" alt="Abhijeet Contribution Graph" />
 </a>
 
 <br/><br/>
