@@ -1,18 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
   <defs>
-    <filter id="g" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
+    <linearGradient id="bladeGlint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(56,189,248,0)"/>
+      <stop offset="50%" stop-color="rgba(56,189,248,0.85)"/>
+      <stop offset="100%" stop-color="rgba(56,189,248,0)"/>
+    </linearGradient>
+    <clipPath id="bladeClip">
+      <polygon points="60,72 146,59 182,74 146,89 60,77"/>
+    </clipPath>
+    <filter id="g" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   <style>
-    @keyframes floatBlade { 0%, 100% { transform: translateY(0px) rotate(-32deg); } 50% { transform: translateY(-6px) rotate(-29deg); } }
-    .blade { transform-origin: 110px 75px; animation: floatBlade 3.4s ease-in-out infinite; }
+    @keyframes floatBlade { 0%, 100% { transform: translateY(0px) rotate(-32deg); } 50% { transform: translateY(-7px) rotate(-27deg); } }
+    @keyframes sliceSweep { 0% { transform: translateX(-60px); } 45%, 100% { transform: translateX(180px); } }
+    @keyframes sparkTwinkle { 0%, 100% { opacity: 0.25; transform: scale(0.75); } 50% { opacity: 1; transform: scale(1.25); } }
+    @keyframes energyPulse { 0%, 100% { stroke-opacity: 0.7; } 50% { stroke-opacity: 1; } }
+
+    .blade { transform-origin: 110px 75px; animation: floatBlade 3.1s ease-in-out infinite; }
+    .glint { animation: sliceSweep 2.8s ease-in-out infinite; }
+    .spark1 { transform-origin: 184px 36px; animation: sparkTwinkle 1.8s ease-in-out infinite; }
+    .spark2 { transform-origin: 42px 118px; animation: sparkTwinkle 2.2s ease-in-out 0.9s infinite; }
+    .edge { animation: energyPulse 1.6s ease-in-out infinite; }
   </style>
+
+  <!-- Orbiting Cyber Sparks -->
+  <polygon points="184,28 187,34 193,36 187,38 184,44 181,38 175,36 181,34" fill="#38bdf8" class="spark1" filter="url(#g)"/>
+  <polygon points="42,112 44,116 48,118 44,120 42,124 40,120 36,118 40,116" fill="#ffffff" class="spark2" filter="url(#g)"/>
+
   <g class="blade">
     <!-- Stylized Persona-style Cyber Blade with CODE engraving -->
-    <polygon points="28,72 148,54 196,74 148,94 28,78" fill="#040b1c" stroke="#38bdf8" stroke-width="3.5" filter="url(#g)"/>
+    <polygon points="28,72 148,54 196,74 148,94 28,78" fill="#040b1c" stroke="#38bdf8" stroke-width="3.5" filter="url(#g)" class="edge"/>
     <polygon points="60,72 146,59 182,74 146,89 60,77" fill="#ffffff"/>
+    <!-- Animated Laser Glint Sweeping Along Blade -->
+    <g clip-path="url(#bladeClip)">
+      <g transform="skewX(-25)">
+        <rect x="40" y="54" width="38" height="42" fill="url(#bladeGlint)" class="glint"/>
+      </g>
+    </g>
     <rect x="14" y="64" width="26" height="22" rx="4" fill="#0066ff" stroke="#ffffff" stroke-width="2.5"/>
     <rect x="44" y="52" width="10" height="46" rx="3" fill="#38bdf8" stroke="#040b1c" stroke-width="2.5"/>
     <text x="115" y="80" text-anchor="middle" font-family="Impact, sans-serif" font-size="19" letter-spacing="1.5" fill="#040b1c">&lt;AI/&gt;</text>
