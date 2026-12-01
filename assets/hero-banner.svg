@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="blueHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0044dd"/>
+      <stop offset="55%" stop-color="#0066ff"/>
+      <stop offset="100%" stop-color="#0095ff"/>
+    </linearGradient>
+    <radialGradient id="navyGlow" cx="65%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#0d2b6b"/>
+      <stop offset="65%" stop-color="#050d22"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </radialGradient>
+    <linearGradient id="cyanEdge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0066ff"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="rgba(255,255,255,0.12)"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes pulseRing { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.95; } }
+    @keyframes scanDash { to { stroke-dashoffset: -60; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .float { animation: floatSlow 4s ease-in-out infinite; }
+    .pulse { animation: pulseRing 2.8s ease-in-out infinite; }
+    .dash { animation: scanDash 3s linear infinite; }
+    .cursor { animation: blink 1s step-end infinite; }
+  </style>
+
+  <!-- Base Frame -->
+  <rect width="1200" height="300" rx="14" fill="url(#blueHero)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#dots)"/>
+
+  <!-- Dynamic Diagonal Split into Deep Midnight Navy Panel (Avatar BG Color) -->
+  <polygon points="730,0 1200,0 1200,300 635,300" fill="url(#navyGlow)"/>
+  <polygon points="730,0 746,0 651,300 635,300" fill="#ffffff"/>
+  <polygon points="746,0 755,0 660,300 651,300" fill="#38bdf8"/>
+
+  <!-- Comic Starburst / Speed Lines Behind Name -->
+  <polygon points="40,35 680,18 615,282 28,265" fill="none" stroke="rgba(4,11,28,0.28)" stroke-width="3" stroke-dasharray="16 10" class="dash"/>
+
+  <!-- Left Ransom / Comic Cutout Name Blocks: ABHIJEET -->
+  <g transform="translate(56, 72)">
+    <!-- Shadow Layer -->
+    <g transform="translate(6, 7)" opacity="0.9">
+      <rect x="0" y="0" width="58" height="68" transform="rotate(-4)" fill="#040b1c"/>
+      <rect x="64" y="-3" width="56" height="68" transform="rotate(3)" fill="#040b1c"/>
+      <rect x="126" y="2" width="58" height="68" transform="rotate(-3)" fill="#040b1c"/>
+      <rect x="190" y="-2" width="38" height="68" transform="rotate(2)" fill="#040b1c"/>
+      <rect x="234" y="1" width="52" height="68" transform="rotate(-4)" fill="#040b1c"/>
+      <rect x="292" y="-3" width="54" height="68" transform="rotate(3)" fill="#040b1c"/>
+      <rect x="352" y="2" width="54" height="68" transform="rotate(-2)" fill="#040b1c"/>
+      <rect x="412" y="-2" width="54" height="68" transform="rotate(4)" fill="#040b1c"/>
+    </g>
+
+    <!-- Crisp Comic Blocks -->
+    <g transform="rotate(-4)"><rect x="0" y="0" width="58" height="68" fill="#ffffff" stroke="#040b1c" stroke-width="4"/><text x="29" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#040b1c">A</text></g>
+    <g transform="translate(64,-3) rotate(3)"><rect x="0" y="0" width="56" height="68" fill="#040b1c" stroke="#38bdf8" stroke-width="3"/><text x="28" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#ffffff">B</text></g>
+    <g transform="translate(126,2) rotate(-3)"><rect x="0" y="0" width="58" height="68" fill="#ffffff" stroke="#040b1c" stroke-width="4"/><text x="29" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#040b1c">H</text></g>
+    <g transform="translate(190,-2) rotate(2)"><rect x="0" y="0" width="38" height="68" fill="#38bdf8" stroke="#040b1c" stroke-width="4"/><text x="19" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#040b1c">I</text></g>
+    <g transform="translate(234,1) rotate(-4)"><rect x="0" y="0" width="52" height="68" fill="#040b1c" stroke="#ffffff" stroke-width="3"/><text x="26" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#38bdf8">J</text></g>
+    <g transform="translate(292,-3) rotate(3)"><rect x="0" y="0" width="54" height="68" fill="#ffffff" stroke="#040b1c" stroke-width="4"/><text x="27" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#040b1c">E</text></g>
+    <g transform="translate(352,2) rotate(-2)"><rect x="0" y="0" width="54" height="68" fill="#040b1c" stroke="#38bdf8" stroke-width="3"/><text x="27" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#ffffff">E</text></g>
+    <g transform="translate(412,-2) rotate(4)"><rect x="0" y="0" width="54" height="68" fill="#ffffff" stroke="#040b1c" stroke-width="4"/><text x="27" y="50" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" fill="#040b1c">T</text></g>
+  </g>
+
+  <!-- Tilted Subtitle Pill: FOUNDER & AI DEVELOPER -->
+  <g transform="translate(92, 165) rotate(-2)">
+    <polygon points="8,0 442,0 430,44 -4,44" fill="#040b1c" stroke="#38bdf8" stroke-width="2.5"/>
+    <text x="218" y="29" text-anchor="middle" font-family="Consolas, monospace" font-size="20" font-weight="800" letter-spacing="3" fill="#ffffff">
+      FOUNDER • SOFXEMO INFOTECH
+    </text>
+  </g>
+
+  <!-- Sub-tagline with blinking cursor -->
+  <g transform="translate(92, 232)">
+    <text x="0" y="0" font-family="Consolas, monospace" font-size="17" font-weight="700" fill="#e0f2fe">
+      &gt; AI-Assisted App, Web &amp; Video Automation Engineer
+    </text>
+    <rect x="502" y="-15" width="10" height="20" fill="#38bdf8" class="cursor"/>
+  </g>
+
+  <!-- Right Side Stylized Cyber-Dev Crest (Matching Avatar's Neon Blue GitHub + </> Aesthetic) -->
+  <g transform="translate(950, 146)">
+    <g class="float">
+      <circle cx="0" cy="0" r="108" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="18 10" class="dash"/>
+      <circle cx="0" cy="0" r="92" fill="#071535" stroke="#0077ff" stroke-width="4" filter="url(#glow)"/>
+      <circle cx="0" cy="0" r="78" fill="none" stroke="rgba(56,189,248,0.45)" stroke-width="2" class="pulse"/>
+
+      <!-- Stylized Angular Code Brackets & Lightning Bolt -->
+      <path d="M-42,-16 L-64,0 L-42,16" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M42,-16 L64,0 L42,16" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="8,-34 -16,4 4,4 -8,34 20,-4 0,-4" fill="#38bdf8" filter="url(#glow)"/>
+
+      <!-- Comic Badge Tag -->
+      <g transform="translate(-85, 78) rotate(-4)">
+        <polygon points="6,0 170,0 164,30 0,30" fill="#0066ff" stroke="#ffffff" stroke-width="2.5"/>
+        <text x="85" y="21" text-anchor="middle" font-family="Impact, sans-serif" font-size="16" letter-spacing="2" fill="#ffffff">SOFXEMO // AI</text>
+      </g>
+    </g>
+  </g>
+</svg>

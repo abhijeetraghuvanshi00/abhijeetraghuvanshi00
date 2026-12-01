@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 148" width="540" height="148">
+  <defs>
+    <linearGradient id="cardBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0048e0"/>
+      <stop offset="100%" stop-color="#0080ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="532" height="140" rx="12" fill="url(#cardBlue)" stroke="#38bdf8" stroke-width="3"/>
+  <text x="24" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">📌 video-studio-pro</text>
+  <rect x="415" y="18" width="102" height="26" rx="13" fill="#040b1c" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="466" y="36" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38bdf8">FLAGSHIP</text>
+
+  <text x="24" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e0f2fe">
+    AI-powered 4K video production plugin for Antigravity &amp; Claude Code:
+  </text>
+  <text x="24" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e0f2fe">
+    B-roll overlays, MODNet neural cutouts, voice mastering &amp; captions.
+  </text>
+
+  <circle cx="32" cy="122" r="6" fill="#38bdf8"/>
+  <text x="45" y="127" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#ffffff">Python • OpenCV • Playwright • FFmpeg</text>
+</svg>

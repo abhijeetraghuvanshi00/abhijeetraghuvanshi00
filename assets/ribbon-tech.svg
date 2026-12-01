@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 84" width="420" height="84">
+  <polygon points="20,26 382,14 364,68 38,74" transform="translate(5,5)" fill="#0055ff"/>
+  <polygon points="20,26 382,14 364,68 38,74" fill="#040b1c" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="44,6 134,2 128,26 38,28" fill="#ffffff" stroke="#040b1c" stroke-width="3"/>
+  <text x="86" y="20" text-anchor="middle" font-family="Impact, sans-serif" font-size="13" letter-spacing="1" fill="#0055ff">ARSENAL</text>
+  <polygon points="362,24 408,40 358,56" fill="#38bdf8" stroke="#040b1c" stroke-width="3"/>
+  <text x="200" y="53" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="30" letter-spacing="2.5" fill="#ffffff">My Tech Stack</text>
+</svg>

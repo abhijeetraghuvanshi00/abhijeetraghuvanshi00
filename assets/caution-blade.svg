@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <defs>
+    <filter id="g" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    @keyframes floatBlade { 0%, 100% { transform: translateY(0px) rotate(-32deg); } 50% { transform: translateY(-6px) rotate(-29deg); } }
+    .blade { transform-origin: 110px 75px; animation: floatBlade 3.4s ease-in-out infinite; }
+  </style>
+  <g class="blade">
+    <!-- Stylized Persona-style Cyber Blade with CODE engraving -->
+    <polygon points="28,72 148,54 196,74 148,94 28,78" fill="#040b1c" stroke="#38bdf8" stroke-width="3.5" filter="url(#g)"/>
+    <polygon points="60,72 146,59 182,74 146,89 60,77" fill="#ffffff"/>
+    <rect x="14" y="64" width="26" height="22" rx="4" fill="#0066ff" stroke="#ffffff" stroke-width="2.5"/>
+    <rect x="44" y="52" width="10" height="46" rx="3" fill="#38bdf8" stroke="#040b1c" stroke-width="2.5"/>
+    <text x="115" y="80" text-anchor="middle" font-family="Impact, sans-serif" font-size="19" letter-spacing="1.5" fill="#040b1c">&lt;AI/&gt;</text>
+  </g>
+</svg>

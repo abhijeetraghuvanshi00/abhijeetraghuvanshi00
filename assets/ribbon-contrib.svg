@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 84" width="460" height="84">
+  <style>
+    @keyframes shimmer { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+    .tag { animation: shimmer 2.5s ease-in-out infinite; }
+  </style>
+  <!-- Jagged Comic Speech Ribbon -->
+  <polygon points="24,26 420,14 402,68 42,74" transform="translate(5,5)" fill="#0055ff"/>
+  <polygon points="24,26 420,14 402,68 42,74" fill="#040b1c" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Left Top Mini Tab -->
+  <polygon points="48,6 138,2 132,26 42,28" fill="#ffffff" stroke="#040b1c" stroke-width="3"/>
+  <text x="90" y="20" text-anchor="middle" font-family="Impact, sans-serif" font-size="13" letter-spacing="1" fill="#0055ff" class="tag">LIVE</text>
+  <!-- Right Jagged Spike -->
+  <polygon points="400,24 448,40 396,56" fill="#38bdf8" stroke="#040b1c" stroke-width="3"/>
+  <text x="220" y="53" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="30" letter-spacing="2.5" fill="#ffffff">My Contributions</text>
+</svg>

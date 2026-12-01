@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" width="380" height="380">
+  <defs>
+    <linearGradient id="shieldBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0044dd"/>
+      <stop offset="55%" stop-color="#0077ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="neon" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    @keyframes hoverTilt { 0%, 100% { transform: translateY(0px) rotate(-6deg); } 50% { transform: translateY(-9px) rotate(-3deg); } }
+    @keyframes flameFlicker { 0%, 100% { transform: scale(1); opacity: 0.95; } 50% { transform: scale(1.06); opacity: 1; } }
+    .emblem { transform-origin: 190px 190px; animation: hoverTilt 4.2s ease-in-out infinite; }
+    .flame { transform-origin: 220px 245px; animation: flameFlicker 2.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Subtle Aura Backplate -->
+  <circle cx="190" cy="190" r="145" fill="rgba(0, 102, 255, 0.14)" filter="url(#neon)"/>
+
+  <!-- Persona-Style Tilted Cyber Crest Emblem (Electric Blue + Midnight Navy + Crisp White) -->
+  <g class="emblem">
+    <!-- Outer Jagged Comic Shadow -->
+    <polygon points="88,82 288,58 318,162 246,322 72,272 52,158" transform="translate(9,10)" fill="#040b1c"/>
+    <!-- Electric Blue Main Body -->
+    <polygon points="88,82 288,58 318,162 246,322 72,272 52,158" fill="url(#shieldBlue)" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Inner Midnight Navy Cutout -->
+    <polygon points="106,104 268,85 290,162 234,292 92,252 78,162" fill="#06122c" stroke="#38bdf8" stroke-width="3.5"/>
+
+    <!-- Stylized Cyber Crown / Flame Crest -->
+    <g class="flame">
+      <path d="M135,248 C115,205 140,165 170,150 C162,175 182,188 196,172 C210,152 204,122 224,108 C258,136 268,195 236,245 C212,265 162,272 135,248 Z"
+            fill="#ffffff" stroke="#040b1c" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Glowing Code Eye Inside Flame -->
+      <polygon points="168,200 228,184 218,224 162,226" fill="#0066ff" stroke="#040b1c" stroke-width="3.5"/>
+      <text x="194" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="22" font-weight="900" fill="#ffffff">&lt;/&gt;</text>
+    </g>
+
+    <!-- Bottom Ribbon Tag -->
+    <g transform="translate(88, 255) rotate(-5)">
+      <polygon points="0,0 198,0 188,36 -10,36" fill="#040b1c" stroke="#38bdf8" stroke-width="3"/>
+      <text x="94" y="25" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="20" letter-spacing="2" fill="#ffffff">SOFXEMO DEV</text>
+    </g>
+  </g>
+</svg>
